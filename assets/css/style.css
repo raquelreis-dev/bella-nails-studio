@@ -16,3 +16,114 @@ body{
     max-width:1200px;
     margin:0 auto;
 }
+/* ===== ESTILOS GERAIS E TIPOGRAFIA ===== */
+h1, h2, h3 {
+    color: #222;
+    margin-bottom: 15px;
+}
+
+a {
+    text-decoration: none; /* Tira o sublinhado dos links */
+    color: inherit; /* Faz o link herdar a cor do texto ao redor */
+}
+
+/* ===== HEADER (TOPO) ===== */
+.header {
+    background-color: #ffffff;
+    padding: 20px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); /* Sombra bem sutil embaixo */
+    position: sticky; /* Faz o header "colar" no topo quando rolar a tela */
+    top: 0;
+    z-index: 1000; /* Garante que o header fique por cima de tudo */
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between; /* Logo na esquerda, menu no meio, botão na direita */
+    align-items: center; /* Alinha tudo no centro verticalmente */
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #b76e79; /* Cor rosé/dourado */
+}
+
+.nav ul {
+    display: flex;
+    list-style: none; /* Tira as bolinhas da lista */
+    gap: 30px; /* Espaço entre os itens do menu */
+}
+
+.nav a:hover {
+    color: #b76e79; /* Muda de cor quando passa o mouse */
+    transition: 0.3s;
+}
+
+/* ===== BOTÕES ===== */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 30px; /* Bordas arredondadas */
+    font-weight: bold;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: #b76e79;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #9c5a63; /* Cor mais escura ao passar o mouse */
+}
+
+.btn-whatsapp {
+    background-color: #25D366; /* Verde oficial do WhatsApp */
+    color: #ffffff;
+    margin-top: 20px;
+}
+
+.btn-whatsapp:hover {
+    background-color: #1ebe5d;
+}
+
+/* ===== HERO (A PRIMEIRA TELA) ===== */
+.hero {
+    padding: 80px 0;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center; /* Alinha o texto e a imagem no meio */
+    justify-content: space-between;
+    gap: 40px; /* Espaço entre o texto e a imagem */
+}
+
+.hero-content {
+    flex: 1; /* Pede para o texto ocupar metade do espaço */
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    color: #b76e79;
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.hero-image {
+    flex: 1; /* Pede para a imagem ocupar a outra metade */
+}
+
+.hero-image img {
+    width: 100%; /* A imagem se ajusta ao container dela */
+    max-width: 500px;
+    border-radius: 20px; /* Deixa a foto com cantos arredondados */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1); /* Sombra elegante na foto */
+}
