@@ -48,7 +48,11 @@ a {
     font-weight: bold;
     color: #b76e79; /* Cor rosé/dourado */
 }
-
+.logo img{
+    height:50px;
+    width:auto;
+    display:block;
+}
 .nav ul {
     display: flex;
     list-style: none; /* Tira as bolinhas da lista */
