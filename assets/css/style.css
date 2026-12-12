@@ -131,3 +131,65 @@ a {
     border-radius: 20px; /* Deixa a foto com cantos arredondados */
     box-shadow: 0 10px 30px rgba(0,0,0,0.1); /* Sombra elegante na foto */
 }
+/* ===== SERVIÇOS ===== */
+.servicos {
+    padding: 80px 0;
+    background-color: #ffffff; /* Fundo branco para contrastar com o bege do site */
+}
+
+.servicos h2 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #b76e79;
+}
+
+.servicos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Cria 3 colunas iguais */
+    gap: 30px; /* Espaço entre os cards */
+}
+
+.card-servico {
+    background: #faf8f5; /* Fundo bege bem clarinho */
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #eee;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efeito de flutuar quando passa o mouse */
+.card-servico:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.card-servico h3 {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.card-servico p {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 20px;
+    min-height: 45px; /* Garante que todos os textos tenham o mesmo tamanho */
+}
+
+.card-servico .tempo {
+    display: block;
+    font-size: 13px;
+    color: #999;
+    margin-bottom: 10px;
+}
+
+.card-servico .preco {
+    display: inline-block;
+    background-color: #b76e79;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+}
