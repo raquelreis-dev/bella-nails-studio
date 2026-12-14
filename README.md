@@ -24,4 +24,4 @@ Site institucional responsivo desenvolvido para um salão de beleza fictício. O
 ## 👩‍💻 Autora
 Desenvolvido por **Raquel Reis**.
 - GitHub: [github.com/raquelreis-dev](https://github.com/raquelreis-dev)
-- LinkedIn: [Seu LinkedIn aqui] 
+- LinkedIn: [www.linkedin.com/in/raquel-reis-a35933437] 
